@@ -1,16 +1,20 @@
-## Hi there 👋
+<p align="center">
+  <h4 align="center"
+    </a>
+    
+![Profile view counter](https://komarev.com/ghpvc/?username=your-github-Namithequeen&label=visitors)
 
-<!--
-**LeonkennedylovesvincentCharbonneau/LeonKennedylovesvincentCharbonneau** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="735" height="588" alt="de6f8f1d91184c66777df3b575b70cd7__fliter--warm-sea__channel--red__mode--multiply" src="https://github.com/user-attachments/assets/839ab7e8-cddf-4bf0-ac87-181f4d4a422d" />
 
-Here are some ideas to get you started:
+<hr>
+icon by laufeyszn
+<hr>
+ships:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+leon x ada x claire
+
+leon x vincent (from deadplate) otp
+
+leon x chris 
+<hr>
+i block freely 
